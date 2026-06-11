@@ -1,0 +1,440 @@
+/* Configurações Gerais e Variáveis de Cores (Paleta Sustentável/Agro) */
+:root {
+    --primary-color: #2e7d32;     /* Verde Folha Escuro */
+    --primary-light: #e8f5e9;    /* Verde Muito Claro */
+    --secondary-color: #8d6e63;  /* Tom de Terra / Marrom */
+    --dark-color: #1b5e20;       /* Verde Floresta Profundo */
+    --text-color: #37474f;       /* Cinza Escuro Slated */
+    --bg-light: #f1f8e9;         /* Fundo levemente esverdeado/creme */
+    --white: #ffffff;
+    --accent-orange: #ff9800;
+    --accent-blue: #0288d1;
+    --border-radius: 8px;
+    --transition: all 0.3s ease;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--text-color);
+    line-height: 1.6;
+    background-color: var(--white);
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section {
+    padding: 80px 0;
+}
+
+.bg-light {
+    background-color: var(--bg-light);
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 2.2rem;
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+.section-header p {
+    font-size: 1.1rem;
+    color: #607d8b;
+}
+
+/* Utilitários de Texto */
+.text-green { color: var(--primary-color); }
+.text-blue { color: var(--accent-blue); }
+.text-orange { color: var(--accent-orange); }
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--dark-color);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--primary-color);
+    border: 2px solid var(--primary-color);
+}
+
+.btn-secondary:hover {
+    background-color: var(--primary-light);
+}
+
+/* Navbar */
+.navbar {
+    background-color: var(--white);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 15px 0;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 500;
+    transition: var(--transition);
+}
+
+.nav-links a:hover {
+    color: var(--primary-color);
+}
+
+/* Hero Section */
+.hero {
+    padding: 80px 0;
+    background: linear-gradient(135deg, var(--white) 60%, var(--primary-light) 100%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.badge {
+    background-color: var(--primary-light);
+    color: var(--primary-color);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    color: var(--dark-color);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #546e7a;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* Simulador do Painel (Mockup Dashboard) */
+.dashboard-mockup {
+    background-color: #263238;
+    border-radius: var(--border-radius);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+    overflow: hidden;
+}
+
+.mockup-header {
+    background-color: #1c272c;
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+.dot.red { background-color: #ff5f56; }
+.dot.yellow { background-color: #ffbd2e; }
+.dot.green { background-color: #27c93f; }
+
+.mockup-title {
+    color: #90a4ae;
+    font-size: 0.8rem;
+    margin-left: 10px;
+}
+
+.mockup-body {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.widget {
+    background-color: #37474f;
+    padding: 15px;
+    border-radius: 6px;
+    color: var(--white);
+}
+
+.widget.full-width {
+    grid-column: span 2;
+}
+
+.widget h4 {
+    font-size: 0.9rem;
+    margin-bottom: 8px;
+    color: #b0bec5;
+}
+
+.widget-value {
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+
+.status {
+    font-size: 0.75rem;
+    padding: 2px 6px;
+    border-radius: 4px;
+    margin-left: 5px;
+    vertical-align: middle;
+}
+
+.status.ideal { background-color: rgba(76, 175, 80, 0.2); color: #81c784; }
+.status.positive { background-color: rgba(2, 136, 209, 0.2); color: #4fc3f7; }
+
+.progress-bar {
+    background-color: #546e7a;
+    height: 8px;
+    border-radius: 4px;
+    margin: 8px 0;
+    overflow: hidden;
+}
+
+.progress {
+    background-color: var(--primary-color);
+    height: 100%;
+}
+
+/* Cards de Funções */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+    transition: var(--transition);
+    border-bottom: 3px solid transparent;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.card-icon {
+    font-size: 2rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: var(--dark-color);
+}
+
+/* Abas de Tecnologia */
+.tech-tabs {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.tab-buttons {
+    display: flex;
+    justify-content: center;
+    border-bottom: 2px solid var(--primary-light);
+    margin-bottom: 30px;
+}
+
+.tab-btn {
+    background: none;
+    border: none;
+    padding: 15px 25px;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-color);
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.tab-btn:hover, .tab-btn.active {
+    color: var(--primary-color);
+    border-bottom: 3px solid var(--primary-color);
+}
+
+.tab-content {
+    display: none;
+    padding: 20px;
+    background-color: var(--primary-light);
+    border-radius: var(--border-radius);
+    text-align: center;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h3 {
+    color: var(--dark-color);
+    margin-bottom: 10px;
+}
+
+/* Lista de Benefícios */
+.benefit-grid {
+    grid-template-columns: 1fr 1fr;
+}
+
+.benefit-item {
+    display: flex;
+    gap: 20px;
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: var(--border-radius);
+}
+
+.benefit-item i {
+    font-size: 2.5rem;
+    margin-top: 5px;
+}
+
+.benefit-item h3 {
+    color: var(--dark-color);
+    margin-bottom: 5px;
+}
+
+/* Cards de Preço / Modelo de Negócio */
+.price-card {
+    background-color: var(--white);
+    padding: 40px 30px;
+    border-radius: var(--border-radius);
+    text-align: center;
+    border: 1px solid #e0e0e0;
+    position: relative;
+}
+
+.price-card.featured {
+    border: 2px solid var(--primary-color);
+    transform: scale(1.05);
+}
+
+.badge-featured {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.price-card h3 {
+    font-size: 1.5rem;
+    color: var(--dark-color);
+    margin-bottom: 15px;
+}
+
+.price-desc {
+    font-size: 0.95rem;
+    margin-bottom: 25px;
+    min-height: 70px;
+}
+
+.price-tag {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--text-color);
+    margin-bottom: 10px;
+}
+
+/* Rodapé */
+.footer {
+    background-color: var(--dark-color);
+    color: var(--white);
+    padding: 40px 0;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.footer p {
+    margin-bottom: 10px;
+}
+
+/* Responsividade Básica (Dispositivos Móveis) */
+@media (max-width: 768px) {
+    .hero-grid, .benefit-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-links, .navbar .btn {
+        display: none; /* Simplificação para mobile */
+    }
+    .tab-buttons {
+        flex-direction: column;
+    }
+    .price-card.featured {
+        transform: scale(1);
+    }
+}

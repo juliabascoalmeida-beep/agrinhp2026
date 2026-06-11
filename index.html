@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoAgro - Monitoramento Ambiental Inteligente</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> <span>EcoAgro</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#funcoes">Funções</a></li>
+                    <li><a href="#tecnologia">Tecnologia</a></li>
+                    <li><a href="#beneficios">Benefícios</a></li>
+                    <li><a href="#negocios">Modelo de Negócios</a></li>
+                </ul>
+            </nav>
+            <a href="#contato" class="btn btn-primary">Testar Demonstração</a>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <span class="badge">Tecnologia no Campo</span>
+                <h1>Produção agrícola mais sustentável, eficiente e rentável</h1>
+                <p>Uma plataforma digital completa que ajuda produtores rurais a monitorar, gerenciar e melhorar o desempenho ambiental de suas propriedades em tempo real.</p>
+                <div class="hero-actions">
+                    <a href="#funcoes" class="btn btn-primary">Conhecer Funções</a>
+                    <a href="#beneficios" class="btn btn-secondary">Ver Benefícios</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="mockup-title">Painel EcoAgro - Fazenda Vista Alegre</span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="widget">
+                            <h4><i class="fa-solid fa-droplet text-blue"></i> Umidade do Solo</h4>
+                            <p class="widget-value">42% <span class="status ideal">Ideal</span></p>
+                        </div>
+                        <div class="widget">
+                            <h4><i class="fa-solid fa-cloud-sun text-orange"></i> Créditos de Carbono</h4>
+                            <p class="widget-value">+14.2 t <span class="status positive">Acumulado</span></p>
+                        </div>
+                        <div class="widget full-width">
+                            <h4><i class="fa-solid fa-seedling text-green"></i> Status de Irrigação</h4>
+                            <div class="progress-bar"><div class="progress" style="width: 68%;"></div></div>
+                            <small>Eficiência de consumo: 92%</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="funcoes" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Principais Funções da Plataforma</h2>
+                <p>Tudo o que você precisa para gerenciar os indicadores ambientais da sua fazenda.</p>
+            </div>
+            <div class="grid card-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-temperature-half"></i></div>
+                    <h3>Solo e Clima</h3>
+                    <p>Monitoramento contínuo de umidade, temperatura e qualidade nutricional do solo.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-faucet-drip"></i></div>
+                    <h3>Controle de Irrigação</h3>
+                    <p>Gestão inteligente e precisa do consumo de água, evitando desperdícios desnecessários.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-tree"></i></div>
+                    <h3>Emissões de Carbono</h3>
+                    <p>Cálculo automatizado da pegada de carbono da fazenda e geração de inventários.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-bug-slash"></i></div>
+                    <h3>Riscos e Pragas</h3>
+                    <p>Detecção precoce de ameaças, pragas e doenças na lavoura por análise de dados.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Relatórios ESG</h3>
+                    <p>Geração automática de relatórios ambientais e indicadores ESG prontos para o mercado.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tecnologia" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Tecnologia de Ponta</h2>
+                <p>Integramos as melhores ferramentas de hardware e software do mercado.</p>
+            </div>
+            <div class="tech-tabs">
+                <div class="tab-buttons">
+                    <button class="tab-btn active" onclick="openTab(event, 'iot')">Sensores IoT</button>
+                    <button class="tab-btn" onclick="openTab(event, 'drones')">Drones e Satélites</button>
+                    <button class="tab-btn" onclick="openTab(event, 'ia')">Inteligência Artificial</button>
+                    <button class="tab-btn" onclick="openTab(event, 'app')">Aplicativo e Painel</button>
+                </div>
+                <div class="tab-content active" id="iot">
+                    <h3>Sensores IoT (Internet das Coisas)</h3>
+                    <p>Dispositivos instalados diretamente no campo que coletam dados de hora em hora sobre as condições da terra e do clima, enviando tudo direto para a nuvem.</p>
+                </div>
+                <div class="tab-content" id="drones">
+                    <h3>Drones e Imagens de Satélite</h3>
+                    <p>Mapeamento aéreo detalhado que permite enxergar manchas de seca, falhas de plantio e áreas de preservação permanente com precisão milimétrica.</p>
+                </div>
+                <div class="tab-content" id="ia">
+                    <h3>Inteligência Artificial</h3>
+                    <p>Algoritmos avançados que cruzam os dados históricos para prever surtos de pragas e sugerir a quantidade exata de irrigação necessária.</p>
+                </div>
+                <div class="tab-content" id="app">
+                    <h3>Aplicativo e Painel Online</h3>
+                    <p>Sua fazenda na palma da mão. Uma interface intuitiva e simples, feita para o produtor rural acompanhar os dados no celular ou no computador, mesmo sem sinal de internet no campo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="beneficios" class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Por que escolher a nossa plataforma?</h2>
+                <p>A tecnologia como sua aliada para gerar sustentabilidade e rentabilidade.</p>
+            </div>
+            <div class="grid benefit-grid">
+                <div class="benefit-item">
+                    <i class="fa-solid fa-piggy-bank text-green"></i>
+                    <div>
+                        <h3>Redução de custos e desperdícios</h3>
+                        <p>Reduza drasticamente o uso excessivo de defensivos e otimize as operações diárias da fazenda.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-hand-holding-droplet text-blue"></i>
+                    <div>
+                        <h3>Uso eficiente de água e insumos</h3>
+                        <p>Aplique água e nutrientes apenas onde e quando a planta realmente precisa.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-earth-americas text-green"></i>
+                    <div>
+                        <h3>Maior sustentabilidade da produção</h3>
+                        <p>Garanta que sua propriedade respeite o ecossistema, valorizando sua terra a longo prazo.</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-certificate text-orange"></i>
+                    <div>
+                        <h3>Certificações e Créditos de Carbono</h3>
+                        <p>Facilidade para obter selos verdes internacionais e monetizar sua floresta em programas de crédito de carbono.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="negocios" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Planos e Modelos de Negócio</h2>
+                <p>Soluções flexíveis e modulares moldadas para o tamanho da sua propriedade.</p>
+            </div>
+            <div class="grid price-grid">
+                <div class="price-card">
+                    <h3>Assinatura Mensal</h3>
+                    <p class="price-desc">Acesso completo à plataforma digital, alertas em tempo real e relatórios básicos.</p>
+                    <span class="price-tag">Sob Consulta</span>
+                    <p><small>Cobrado por hectare/mês</small></p>
+                </div>
+                <div class="price-card featured">
+                    <span class="badge-featured">Mais Vendido</span>
+                    <h3>Sensores e Equipamentos</h3>
+                    <p class="price-desc">Aquisição de kits de sensores IoT robustos e configurados sob medida para seu solo.</p>
+                    <span class="price-tag">Venda Direta</span>
+                    <p><small>Garantia e suporte técnico inclusos</small></p>
+                </div>
+                <div class="price-card">
+                    <h3>Consultoria Especializada</h3>
+                    <p class="price-desc">Análise profunda dos indicadores ESG da fazenda com engenheiros agrônomos dedicados.</p>
+                    <span class="price-tag">Por Projeto</span>
+                    <p><small>Auditorias e certificações ambientais</small></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 EcoAgro. Monitoramento Ambiental Inteligente. Todos os direitos reservados.</p>
+            <p>Ideia Central: Usar tecnologia para tornar a produção agrícola mais sustentável, eficiente e rentável.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
